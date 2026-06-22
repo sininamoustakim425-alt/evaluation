@@ -1,0 +1,2 @@
+import {defineStore} from 'pinia';
+export const useFavorisStore=defineStore('favoris',{state:()=>({favoris:[]}),actions:{ajouter(f){this.favoris.push(f)},supprimer(id){this.favoris=this.favoris.filter(x=>x.id!==id)}}});

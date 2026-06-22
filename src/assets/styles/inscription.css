@@ -1,0 +1,115 @@
+/* =============================
+   INSCRIPTION - SECTION PRINCIPALE
+============================= */
+.inscription-section {
+  padding: 72px 24px;
+  background: linear-gradient(180deg, #f8faff 0%, #ffffff 100%);
+}
+
+.inscription-container {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.inscription-card {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.06);
+  overflow: hidden;
+}
+
+.inscription-card-body {
+  padding: 48px;
+}
+
+.inscription-kicker {
+  margin: 0 0 8px;
+  color: var(--color-primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.inscription-title {
+  margin: 0;
+  color: var(--color-dark);
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  font-weight: 800;
+}
+
+.inscription-text {
+  margin: 12px 0 30px;
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+.inscription-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--color-dark);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(74, 108, 247, 0.08);
+}
+
+.inscription-button {
+  width: 100%;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.inscription-button:hover {
+  background: var(--color-primary-dark);
+}
+
+/* =============================
+   INSCRIPTION - RESPONSIVE
+============================= */
+@media (max-width: 768px) {
+  .inscription-card-body {
+    padding: 32px 22px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

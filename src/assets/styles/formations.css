@@ -1,0 +1,46 @@
+/* =============================
+   FORMATIONS - SECTION PRINCIPALE
+============================= */
+.formations-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+/* =============================
+   FORMATIONS - EN-TÊTE
+============================= */
+.formations-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.formations-title {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 800;
+  color: var(--color-dark);
+  margin: 0 0 12px;
+}
+
+.formations-subtitle {
+  font-size: 1rem;
+  color: var(--color-muted);
+  margin: 0;
+}
+
+/* =============================
+   FORMATIONS - GRILLE
+============================= */
+.formations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.formations-grid__item {
+  display: flex;
+}
+
+.formations-grid__item > * {
+  width: 100%;
+}
